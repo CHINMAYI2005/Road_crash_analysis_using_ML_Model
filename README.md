@@ -147,10 +147,12 @@ Every machine learning model integrated into the platform has been retrained, hy
 ## 📂 Project Directory Structure
 
 ```text
-India_RoadCrash_Detection_Using_ML/
+Road_crash_analysis_using_ML_Model/
 ├── app.py                         # Flask application entry point & route definitions
 ├── config.py                      # Centralized configuration & file path resolver
 ├── requirements.txt               # Manifest of required Python libraries
+├── run_app.bat                    # One-click Windows setup & launch script
+├── CLIENT_RUN_INSTRUCTIONS.md     # Step-by-step client setup & execution guide
 ├── README.md                      # Comprehensive project manual & documentation
 ├── train_india_risk_model.py      # Model training script for National Risk Classifier (84.83%)
 ├── train_bengaluru_model.py       # Model training script for Urban Telemetry Classifier (99.99%)
@@ -206,8 +208,8 @@ India_RoadCrash_Detection_Using_ML/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Akash4075/India_RoadCrash_Detection_Using_ML.git
-cd India_RoadCrash_Detection_Using_ML
+git clone https://github.com/CHINMAYI2005/Road_crash_analysis_using_ML_Model.git
+cd Road_crash_analysis_using_ML_Model
 ```
 
 ### 2. Create and Activate a Virtual Environment
